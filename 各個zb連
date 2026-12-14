@@ -7,22 +7,17 @@ Citytv News,https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Liv
 City News Toronto,https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-1Mbps.m3u8
 TheWeatherNetworkCA,https://amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv/ts-us-e2-n1/playlist/amg01442-pelmorexcorp-theweathernetwork-lgca/cb553d1e7f6c678a93d43e61d4ef41a4da2427fc087a8d6933fb4b926bc10f41f8eda29ab30fb02b04940fa73f4e380d4d1a9a4ace0362d7b66aa9515b7d121b9d81a20a99d94e5cd58d5d5173f7651b52f91016d6354b59f1dd3724c97db9700e16a82e6b553982f449de2e109add5f947e2d8eb3dd7f39635a4ffc0c0bb4e207bcfae25a5bdb6ab3a54a1a9d7e41e6d341d4d61cead2c95a9f15876bf9409b92ed898214d0819635ac50b06051026317f7817d808759b3cc936a3c917023436c3a8ccea8da6b0aaf646663d5dee09a58a550a4e624857379ba10885c903f986ebf1bab933ecac380fe72710697f074530295d78cb7a14a59d067ffb1a7c8606c8bff027944d01fb6484703a5cef424b6ea23b7951ab8ee127753c19556d59ca293e1b1804fee49a0adcfb90d72714d252fa360f8db07b528d96be6cf03314a4856be935acaf4b6345d596eb6b061e236298af2a4ade25449a0071a5efb2ed55a111eab5e0947c900cda7661ce3400b812673f24847e628988305c59a819f6c50b4dad40cfc60fabb1ec0ef70c2075562219cc7026b7775408aad0c62317dd00be0d6dce8740c0de3f3c8f2b22352690233773aa2c1c24fb6a1e40c312b9b234c06751404d811d71bb96a2d3b1be82389ed631a84023263e2a22954596982d1a184f5b9a0298e5bf6f9d41a0a046d5a8d16387c2ab9da8c5dee765f7f685a851b6547cf733030d1a1e8d7bea55aefb85b8b144e3b54e0d42a1b7d381b620e88de6fd34ef0e175d3fdf17be8dfbf2f1ffb56cf00148d9ede79f6e98dc2460be2c43d755cb6e317fa5118e933f80eb5880db2dc54020f72444dd48757fa56bdadf7ad40a10888792a5dcf4792b8dee9ad0c3de695597d3a0f54036642735e60d2b0ee4d265ad3881ed678dbb116c32d55372c09d986104c85e7790f993b6a12d5caa5b08aee3322f54ddb5bfa452d926a575c8bab39ee90fcfafc861d336abc8d826a9a9cd2f9a6bbcb226d45683f95ce4b4672d42a82eb6d84963952dcb4b9e5b016fff449a8d9fed41bd77ecdfeb207ba9599bec863164a5f448eb99d983afaccc7c12619a12003178e9eecb444f6dfae0e7beb2780cf673ce856f63ab8283eff6c6b38c419537fb4ea9c2e600a61aa900711cd36ae233332d2c5886d3ac8cc35422cf180da0056850412e5080b2ffc3cb2aabe6a66efa81c1359b64b2e826381c499715871eebd5565124d5d45368015637bad7e4bb50abee1d5b46a0b8715c55a6ce837fc9417ef8924dadee8bfeee9316ea2b72b13f104e842f900c6cb80f53deb0235ff26c15432e88f9ccdc9eac6a5c6904b094fd817cd7ba71cfee99ad14d746d2b8e306a1f17ab6784616f749bcb52c6a23f09a7ceed0fc67c39660a063fc21cfed155677663b1a41ab9d879697d6320e2a154e1f3d5f0cc38fa11be2c62b4dd46123a594b5558e06e0921/26/1920x1080_8048040/index.m3u8
 The Weather Network,https://jmp2.uk/stvp-CABC23000223U
+THE WEATHER CHANNEL ,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53310
 CP 24,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53614
 CP 24,https://tvsen6.aynaott.com/cp24/tracks-v1a1/mono.ts.m3u8
-
 CP24,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53614
 CP24備,http://kstv.us:8080/live/stephanierb/5494609031/40740.ts
 CP24,http://107.167.16.138/cp24/tracks-v1a1/mono.ts.m3u8?token=test
 CP24,http://kytv.xyz:80/live/brendan1/brendan1/208975.ts
 CP24,http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/36921.ts
 CP24備,http://tv.cloudcdn.me:80/live.ts?channelId=46836&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-
-
 CTV News,https://jmp2.uk/stvp-CA1400004AE
-
-
 Bloomberg 4k,https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
-
 CBC NEWS,https://jmp2.uk/stvp-CABC2300009KD
 CBC NEWS,https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
 CBC TORONTO,https://aegis-cloudfront-1.tubi.video/c71ce9b6-cddb-4cec-b0db-2f09289f8782/master.m3u8
@@ -30,13 +25,11 @@ CBC TORONTO,https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_T
 CBC News BC,https://jmp2.uk/stvp-CA15000018F
 NTV CANADA,https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
 ICI MONTRÉAL,https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
-
 TVA CA,https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 TVA,http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
 RDI CANADA,https://rcavlive.akamaized.net/hls/live/696615/xcancbft/master_3000.m3u8
 CNA亚洲新闻,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 CNA亚洲新闻,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-CANAL 24 (ESPAÑOL),http://canal2000.berkano-systems.net/streaming/streams/canal2000-720p.m3u8
 DW ESPAÑOL,https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 NHK WORLD JAPAN,https://nhk.lls.pbs.org/index.m3u8
 RT NEWS(Spain),https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
@@ -52,12 +45,7 @@ EURONEWS H,https://a-cdn.klowdtv.com/live3/euronews_720p/chunks.m3u8
 GB News,https://jmp2.uk/stvp-GBBB1600008R3
 Rai News 24,https://jmp2.uk/stvp-IT3200004WU
 RTE NEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53950
-RUSSIA TODAY,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/161350
 SKY NEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53974
-THE WEATHER CHANNEL FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53310
-TVG,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54971
-TVG2,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54972
-
 AJA news,http://live-hls-web-aja.getaj.net/AJA/02.m3u8 
 AJE news English,https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8
 Al Jazeera,https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
@@ -68,7 +56,6 @@ DW Tv,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m
 DW English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 BFM Business,https://jmp2.uk/stvp-FRBD4100006OC
 Fox Business Network,http://tv.cloudcdn.me:80/live.ts?channelId=127049&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-
 fox Business,https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary_400.m3u8
 fox-Business,http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/105893.ts
 Fox News,http://doubleclicktv.live:80/natashahawkins/1784295306/1038
@@ -86,11 +73,8 @@ cnbc asia,http://nmk.ioapk.com:5050/4gtv-live130/index.m3u8?proxy=true
 CNBC-e,https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 Class CNBC,https://jmp2.uk/stvp-IT2700002ZN
 CNBC,https://jmp2.uk/stvp-GBBD3600001NO#https://jmp2.uk/stvp-ITBD3600002PA
-
-
 NBC HD,https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master_5.m3u8
 NBC,https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master_5.m3u8
-
 MSNBC,http://doubleclicktv.live:80/natashahawkins/1784295306/1034
 MSNBC HD,http://4.30.180.36:8420/msnbc/index.m3u8?token=test
 MSNBC ,http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/102192.ts
@@ -99,7 +83,6 @@ MSNBC,http://tv.cloudcdn.me:80/live.ts?channelId=127129&uid=10223&deviceMac=00:1
 MSNBC FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53370
 NBC LX Home,https://jmp2.uk/stvp-USBB40000028E
 NBC News NOW,https://jmp2.uk/stvp-GBBB1500004LG#https://jmp2.uk/stvp-ITBC4000028E#https://jmp2.uk/stvp-CAAJ2700011IF
-
 NBC NOW,https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master_5.m3u8
 NBC NOW,https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 NBC 26,https://content.uplynk.com/channel/1fbfb28ae5044f619f75ae0adb011989.m3u8
@@ -111,7 +94,6 @@ CNN H,https://d3fzntptkfpmvg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b
 CNN,https://jmp2.uk/stvp-ATBD800001VA#https://jmp2.uk/stvp-GBBD8000016N#https://jmp2.uk/stvp-DEBD800001S4#https://jmp2.uk/stvp-CHBD800001D0
 CNN Headlines,https://jmp2.uk/stvp-DEBD19000012M#https://jmp2.uk/stvp-ATBD190000101#https://jmp2.uk/stvp-FRBD190001055#https://jmp2.uk/stvp-CHBD1900001JB#https://jmp2.uk/stvp-ITBD19000097D#https://jmp2.uk/stvp-GBBD1900008O3
 CNN News18,https://jmp2.uk/stvp-INBD1300009QZ
-
 CNN MONEY,https://amg01391-sbtinfast-amg01391c11-lg-br-9982.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnmoneyhevc-lgbr/playlist.m3u8
 CNN HD,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_3_1464000.m3u8
 CNN HD,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
@@ -126,10 +108,6 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 THE WEATHER CHANNEL,https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/3.m3u8
 Rai News 24,https://jmp2.uk/stvp-IT3200004WU
 canada 600新闻台,https://live.xinflix.com/Lshape/tracks-v1a1/mono.m3u8
-AXN,http://125.227.210.55:4050/VideoInput/play.ts
-BBCNews,http://125.227.210.55:8165/VideoInput/play.ts
-Bloomberg,http://125.227.210.55:8161/VideoInput/play.ts
-HBO HD,http://125.227.210.55:1003/VideoInput/play.ts
 
 The Design Network,https://jmp2.uk/stvp-CAAJ3400016J9
 Reuters,https://jmp2.uk/stvp-DEBD4900001QV#https://jmp2.uk/stvp-FRBD490000195#https://jmp2.uk/stvp-GBBD4900001RG
@@ -650,6 +628,9 @@ Sports Grid,https://jmp2.uk/stvp-USBA300031OT
 GOLF N,https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 sky Racing,https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/chunklist_w855578964.m3u8
 sky Racing 2,https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/chunklist_w2077702243.m3u8
+TVG,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54971
+TVG2,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54972
+
 Cricket Gold,https://streams2.sofast.tv/scheduler/scheduleMaster/418/variant/22100033.m3u8
 Cricket Gold,https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418/variant/22100033.m3u8
 golf_channel,https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
